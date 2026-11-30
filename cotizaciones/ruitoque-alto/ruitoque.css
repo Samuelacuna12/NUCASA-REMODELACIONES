@@ -53,3 +53,5 @@ figcaption{margin-top:8px;line-height:1.5}.body-grid{display:grid;grid-template-
 @media(max-width:600px){.photo-grid{gap:11px}.photo-grid .project-photo img{height:clamp(180px,43vw,260px)}.photo-group figcaption{font-size:.85rem}}
 @media(max-width:380px){.photo-grid{grid-template-columns:1fr}.photo-grid .project-photo img{height:auto;max-height:350px}}
 @media print{.photo-zoom,.quote-photo-dialog{display:none}.photo-group{break-inside:avoid}}
+/* Mano de obra */
+.scope-notice{max-width:42ch;line-height:1.5;margin-top:1rem}.quote-pdf-link{display:inline-block;margin:1rem 0;padding:.7rem 1rem;border:1px solid currentColor;text-decoration:underline;text-underline-offset:.2em}.pending-amounts{margin-bottom:1.25rem}.pending-amounts>div{padding:.6rem 0;border-bottom:1px solid #ccc6b6}.pending-amounts dt{font-weight:650}.pending-amounts dd{margin:.2rem 0 0;line-height:1.5}.bill-intro+.bill-intro{margin-top:.7rem}@media print{.quote-pdf-link{display:none}}
