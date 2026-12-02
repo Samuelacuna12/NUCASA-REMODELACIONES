@@ -32,7 +32,8 @@ figcaption{margin-top:8px;line-height:1.5}.body-grid{display:grid;grid-template-
 .ledger tfoot{background:#e4dfd2;font-weight:750}.ledger tfoot td,.ledger tfoot th{padding:12px 8px}
 .civil-estimate{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px 22px;margin-top:28px;padding:clamp(16px,3.2vw,38px);background:#22231f;color:#f2eddf}
 .civil-estimate h3{margin:0}
-.civil-estimate p{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.045em;white-space:nowrap}
+.civil-estimate p{font-size:.92rem;line-height:1.5;margin-top:7px}
+.civil-estimate strong{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.045em;white-space:nowrap}
 .footer{padding:8px 0}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:810px){.body-grid{display:block}.rail{position:static;display:flex;gap:5px 17px;flex-wrap:wrap;padding:15px 0}.rail strong{width:100%;margin:0}.rail a{padding:4px 0}.intro{grid-template-columns:.78fr 1.22fr}.scope-list>div{grid-template-columns:minmax(120px,.38fr) 1fr}}
 @media(max-width:600px){.bar,.bar nav{gap:10px}.bar{min-height:61px}.bar .quote-brand{width:105px}.bar nav a{font-size:.83rem}.outlined{padding-inline:9px}.intro{grid-template-columns:1fr;gap:22px}.intro h1 br{display:none}.intro h1 em:before{content:' '}.intro h1{font-size:clamp(3.4rem,12vw,5rem)}.hero-sub{max-width:none}.date{margin-top:10px}.scope{padding-top:21px}.scope-list>div{display:block}.scope-list dt{margin-bottom:4px}.image-text{grid-template-columns:1fr}.image-text figure img{max-height:345px;object-position:50% 50%}.photo-pair img{height:210px}.ledger th,.ledger td{padding-inline:4px}.ledger th span{font-size:.82rem}}
@@ -66,9 +67,8 @@ figcaption{margin-top:8px;line-height:1.5}.body-grid{display:grid;grid-template-
 }
 .alcoba-closets{margin-bottom:0}
 .alcoba-option{padding:clamp(14px,2.5vw,26px);background:#e4dfd2}
-.alcoba-price{display:flex;justify-content:space-between;align-items:center;gap:8px 22px;flex-wrap:wrap}
-.alcoba-price p{line-height:1.5;max-width:64ch}
-.alcoba-price strong{font-size:clamp(1.3rem,2.5vw,1.65rem);letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.alcoba-option table{margin-top:12px}
+.alcoba-option td{font-weight:750}
 .separate-note{margin-top:12px}
 @media(max-width:600px){
   .alcoba-overview{grid-template-columns:1fr}
