@@ -55,3 +55,22 @@ figcaption{margin-top:8px;line-height:1.5}.body-grid{display:grid;grid-template-
 @media print{.photo-zoom,.quote-photo-dialog{display:none}.photo-group{break-inside:avoid}}
 /* Mano de obra */
 .scope-notice{max-width:42ch;line-height:1.5;margin-top:1rem}.quote-pdf-link{display:inline-block;margin:1rem 0;padding:.7rem 1rem;border:1px solid currentColor;text-decoration:underline;text-underline-offset:.2em}.pending-amounts{margin-bottom:1.25rem}.pending-amounts>div{padding:.6rem 0;border-bottom:1px solid #ccc6b6}.pending-amounts dt{font-weight:650}.pending-amounts dd{margin:.2rem 0 0;line-height:1.5}.bill-intro+.bill-intro{margin-top:.7rem}@media print{.quote-pdf-link{display:none}}
+
+.alcoba-overview{grid-template-columns:minmax(0,1fr) minmax(0,.8fr);margin-bottom:26px}
+.alcoba-overview .project-photo img,.alcoba-closets .project-photo img{
+  display:block;
+  height:auto;
+  aspect-ratio:4/5;
+  object-fit:cover;
+  object-position:center 54%;
+}
+.alcoba-closets{margin-bottom:0}
+.alcoba-option{padding:clamp(14px,2.5vw,26px);background:#e4dfd2}
+.alcoba-price{display:flex;justify-content:space-between;align-items:center;gap:8px 22px;flex-wrap:wrap}
+.alcoba-price p{line-height:1.5;max-width:64ch}
+.alcoba-price strong{font-size:clamp(1.3rem,2.5vw,1.65rem);letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.separate-note{margin-top:12px}
+@media(max-width:600px){
+  .alcoba-overview{grid-template-columns:1fr}
+  .alcoba-overview .project-photo img{aspect-ratio:5/4}
+}
